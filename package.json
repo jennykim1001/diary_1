@@ -1,0 +1,12 @@
+{
+  "name": "ai-emotion-diary",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@google/genai": "^0.3.0"
+  }
+}
